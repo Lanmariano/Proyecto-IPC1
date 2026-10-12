@@ -14,7 +14,7 @@ Mapa descriptivo en dos ejes (Schofield y Sened, 2005, uso semicuantitativo): po
 ## Cómo reproducirlo
 
 ```
-git clone git@github.com:Lanmariano/israel-2026-knesset.git
+git clone git@github.com:Lanmariano/Proyecto-IPC1.git
 ```
 
 Requiere R 4.2 o posterior (Windows, macOS o Linux). El script instala los paquetes que falten: here, tidyverse, ggrepel, ggraph, igraph, scales, patchwork y ragg.
