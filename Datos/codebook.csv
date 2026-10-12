@@ -1,0 +1,29 @@
+campo,valor,definicion
+posicion,A,+2 = anexión o soberanía formal y rechazo explícito al Estado palestino; +1 = línea dura militar sin plan de anexión documentado; 0 = ambiguo; -1 = medidas contra violencia de colonos y gestión civil-militar sin Estado palestino; -2 = separación política o iniciativa diplomática hacia dos Estados
+posicion,B,"+2 = exenciones haredíes o statu quo religioso como condición; +1 = apoyo a exenciones sin ponerlas como condición; 0 = ambiguo; -1 = servicio universal con excepciones limitadas; -2 = servicio universal con sanciones y ruptura del monopolio rabínico, o exclusión de partidos haredíes"
+posicion,C,+2 = apoyo explícito a Netanyahu como primer ministro; +1 = en su bloque con fricciones; 0 = sin alinear o condicionado; -1 = no entra a un gobierno dirigido por él pero no lo veta por completo; -2 = veto total (ni siquiera como ministro)
+posicion,D,"+2 = profundizar la reforma (anulación con 61, nombramientos políticos, destituir a la fiscal general); +1 = reformar o limitar la Corte de forma moderada; 0 = sin posición; -1 = constitución o reglas nuevas que preserven revisión judicial; -2 = revertir la reforma y rechazar la cláusula de anulación"
+variable,E,Inclusión o exclusión de partidos árabes (solo en aristas y vetos; no tiene escala de posición)
+posicion,(vacío),'sin dato': no se halló una declaración de 2025-26; NO rellenar con datos anteriores a 2025
+signo,+,Alianza o afinidad
+signo,-,Veto o rivalidad
+signo,±,Señales contradictorias
+signo,0,Sin información
+tipo_veto,exclusion,No entra a un gobierno donde esté el objetivo
+tipo_veto,condicionado,Entra solo si el objetivo acepta una condición (campo condicion_de_levantamiento)
+tipo_veto,apoyo,"No sostiene (ni siquiera desde fuera) una fórmula de gobierno, p. ej. gobierno minoritario"
+tipo_veto,respaldo,Respaldo POSITIVO (no es veto): recomienda o favorece al objetivo; se dibuja aparte y no cuenta como veto recibido
+tipo_veto,demanda_cartera,No es veto: exigencia de cargo a cambio de entrar a la coalición
+tipo_veto,ninguno,Relación sin veto declarado
+apunta_a,persona,"El veto cae sobre un individuo, no sobre su partido"
+apunta_a,partido,El veto cae sobre la organización
+apunta_a,politica,"El veto es una condición de política (p. ej., ley de reclutamiento)"
+apunta_a,grupo_personas,"El veto cae sobre una categoría de personas (p. ej., quien ocupó cargo el 7-O)"
+apunta_a,mixto,Combina persona con política o grupo; leer la nota
+capa,veto_coalicion,Relación relevante para formar gobierno
+capa,electoral,"Relación técnica o electoral previa (listas, fusiones, excedentes)"
+confianza,A,Documento oficial o estudio revisado por pares
+confianza,B,Prensa seria con al menos dos fuentes
+confianza,C,"Una sola fuente, blog o fuente anónima"
+temporalidad,global,Todos los datos son de 2025 a octubre de 2026; las relaciones de años anteriores pueden tener otro signo y no se usan
+objetivo_tipo,coalicion,"El objetivo es un grupo de aliados identificado por su líder (p. ej., V11: Netanyahu y sus aliados, con objetivo_id = líder)"

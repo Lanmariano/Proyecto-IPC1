@@ -1,0 +1,15 @@
+# Sesión de R / RStudio
+.RData
+.RDataTmp
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
+# macOS
+.DS_Store
+
+# Versiones anteriores y paquetes locales (no forman parte del proyecto compartido)
+R/
+run_all.R
+Reporte.R
+*.zip

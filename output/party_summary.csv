@@ -1,0 +1,15 @@
+partido_id,partido,lider,bloque,A,B,C,D,escanos_maariv,escanos_n12,n_vetos_emitidos,n_vetos_recibidos,n_respaldos_emitidos,n_respaldos_recibidos
+P01,Likud,Benjamin Netanyahu,Bloque de Netanyahu,1,1,2,2,20,21,1,4,0,1
+P02,Yashar,Gadi Eisenkot,Oposición sionista,-1,-1,-2,-2,21,23,8,1,0,0
+P03,B'Yachad (Juntos),Naftali Bennett,Oposición sionista,NA,-2,-1,-1,13,13,5,0,0,0
+P04,Los Demócratas,Yair Golan,Oposición sionista,-2,-2,-2,-2,9,9,2,0,1,0
+P05,Yisrael Beiteinu,Avigdor Liberman,Oposición sionista,1,-2,-2,-1,9,9,5,0,0,0
+P06,Otzma Yehudit,Itamar Ben Gvir,Bloque de Netanyahu,2,1,1,2,8,7,2,2,0,0
+P07,Religious Zionism–Zehut,Bezalel Smotrich,Bloque de Netanyahu,2,1,2,2,6,6,0,1,0,0
+P08,Shas,Aryeh Deri,Bloque de Netanyahu,1,2,1,1,7,7,1,5,0,0
+P09,Judaísmo Unido de la Torá (UTJ),Yaakov Asher (Degel HaTorah); Goldknopf encabeza Agudat Yisrael,Bloque de Netanyahu,1,2,0,1,7,8,2,5,0,0
+P10,Lista Conjunta,Yousef Jabareen (Hadash),Partidos árabes,-2,NA,-1,-1,7,8,0,6,0,0
+P11,Ra'am,Mansour Abbas,Partidos árabes,-2,NA,0,NA,5,5,0,8,0,1
+P12,Amcha Yisrael (Pueblo de Israel),Ofer Winter,Bloque de Netanyahu,2,-1,1,1,4,0,0,0,1,0
+P13,Reservistas–Partido Económico,Yoaz Hendel y Yaron Zelekha,Sin alinear,1,-2,0,1,4,4,1,0,0,0
+P14,Azul y Blanco,Benny Gantz,Oposición sionista,NA,-1,-1,1,0,0,1,0,0,0

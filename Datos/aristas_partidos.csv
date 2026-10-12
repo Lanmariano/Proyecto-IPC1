@@ -1,0 +1,41 @@
+edge_id,capa,partido_1_id,partido_2_id,partido_1,partido_2,variable,signo,tipo_veto,dirigida,emisor_id,cita_o_hecho,inicio,fuente,fecha_dato,confianza,nota
+E01,electoral,P03,,Bennett 2026 / B'Yachad,Yesh Atid,C,+,ninguno,no,,Fusión: 'Todo el centro israelí debe unirse tras Naftali Bennett' (Lapid),2026,JNS; Israel Policy Forum,2026-04-26,A/B,Yesh Atid ya no es nodo independiente
+E02,electoral,P07,,Religious Zionism,Zehut,elect.,+,ninguno,no,,Bloque técnico; Feiglin en el n.º 2,2026,Haaretz (snippet); CIE,2026-09-01,B,
+E03,electoral,P10,,Hadash,Ta'al / Balad,elect.,+,ninguno,no,,Refundan la Lista Conjunta,2026,Times of Israel; CIE,2026-08,B,Componentes dentro de P10
+E04,electoral,P10,P11,Lista Conjunta,Ra'am,E / elect.,±,ninguno,no,,"No hubo lista común (Ra'am exigía bloque técnico), pero anunciaron intención de excedentes",2026,Jerusalem Post; Israel Policy Forum,2026-08/10,B,
+E05,electoral,P08,P09,Shas,UTJ,B / elect.,+,ninguno,no,,Acuerdo de excedentes,2026,Jerusalem Post,2026-10,B,
+E06,electoral,P01,P07,Likud,RZ-Zehut,C / elect.,+,ninguno,no,,Acuerdo de excedentes,2026,Wikipedia; Israel Realtime (Substack),2026-10-06,C,
+E07,electoral,P01,P06,Likud,Otzma Yehudit,C,±,ninguno,no,,El Likud se negó a firmar excedentes; Otzma: 'Netanyahu quiere a Eisenkot en lugar de Ben Gvir'; Likud: Ben Gvir 'corona un gobierno de izquierda',2026,Middle East Monitor; Times of Israel; Substack,2026-09/10,B,
+E08,electoral,P06,P07,Otzma Yehudit,Religious Zionism,elect.,-,ninguno,no,,Ben Gvir rechazó fusionarse; decisión 'final y completa',2026,Times of Israel,2026,B,
+E09,veto_coalicion,P02,P11,Yashar,Ra'am,E,-,condicionado,si,P02,"'No veo ningún partido árabe que acepte mis principios' (cuatro principios, incl. reconocer a Hamás como organización terrorista); un alcalde beduino afirmó contactos, Eisenkot lo niega; Canal 12: 'Plan Eisenkot' de gobierno minoritario con abstención árabe",2026,Jerusalem Post; Times of Israel; INN; Bhol (hebreo),2026-09-16/26,B,"Señales contradictorias (±). Netanyahu afirmó (16-sep) que Eisenkot prometió meter a Ra'am; Yashar lo niega y publicó la grabación, que no muestra tal promesa. Plan declarado en jul 2026: mayoría sionista de 63-64 sin negociar con partidos árabes ni haredíes (N12/Segal)"
+E10,veto_coalicion,P02,P10,Yashar,Lista Conjunta,E,-,condicionado,si,P02,Mismo requisito: reconocer a Hamás como organización terrorista,2026,Jerusalem Post,2026-09-24,B,
+E11,veto_coalicion,P02,P01,Yashar,Likud,C,-,exclusion,si,P02,"No volverá a servir bajo Netanyahu, 'aunque la alternativa sea otra elección'",2026,Ynet,2026-10,B,
+E12,veto_coalicion,P02,P07,Yashar,Religious Zionism,"A, B",-,condicionado,si,P02,"'No lo descalifico personalmente', pero no acepta su apoyo a la ley de evasión ni su manejo de Cisjordania",2026,Jerusalem Post,2026-09-24,B,En C la relación es 0
+E13,veto_coalicion,P02,P06,Yashar,Otzma Yehudit,"C, A",-,exclusion,si,P02,"Según Mueid al-Heib (Radio Nas), Eisenkot dijo que no gobernaría con Smotrich ni con Ben Gvir; Ben Gvir lo demandó por 100,000 NIS",2026,Times of Israel; INN,2026-09,C,De segunda mano
+E14,veto_coalicion,P02,P08,Yashar,Shas,B,±,condicionado,si,P02,'Veo a Shas como socio si acepta los tres principios'; luego 'no veo ningún partido haredí que acepte estas reglas'; Deri: 'odio al judaísmo',2026,Times of Israel; JNS; INN,2026,C,Contradicción
+E15,veto_coalicion,P02,P09,Yashar,UTJ,C,±,ninguno,no,,Abstención tácita reportada para permitir gobierno minoritario; choque frontal en B,2026,Times of Israel,2026-09-29,C,Fuentes anónimas
+E16,veto_coalicion,P02,P03,Yashar,B'Yachad,"C, liderazgo",±,ninguno,no,,Socios de bloque; disputa sobre quién encabeza y sobre 'Netanyahu ministro',2026,Jerusalem Post; Ynet,2026-09-24/10-11,B,
+E17,veto_coalicion,P05,P02,Yisrael Beiteinu,Yashar,"C, gob. minoritario",±,apoyo,si,P05,Sobre el gobierno minoritario: 'No estaré ahí',2026,Times of Israel,2026,B,Aliado en C; veto de apoyo a la fórmula minoritaria
+E18,veto_coalicion,P02,P04,Yashar,Los Demócratas,"A, C",+,ninguno,no,,Golan dice que Eisenkot 'entiende plenamente' la necesidad de separarse de los palestinos,2026,Ynet (opinión),2026-10,C,
+E19,veto_coalicion,P02,P12,Yashar,Amcha Yisrael,C,-,exclusion,si,P02,'No lo veo uniéndose a ninguna coalición',2026,Jerusalem Post,2026-09-24,B,Formulado como predicción
+E20,electoral,P02,P14,Yashar,Azul y Blanco,elect.,-,ninguno,si,P02,Eisenkot pide a Gantz que se retire (las encuestas le dan 1.5%),2026,Ynet,2026-10,B,
+E21,veto_coalicion,P03,P01,B'Yachad,Likud,C,±,condicionado,si,P03,"No entra a un gobierno dirigido por Netanyahu; lo aceptaría como ministro si acepta comisión estatal de investigación, servicio universal y constitución",2026,CIE; Ynet; Jerusalem Post,2026-10-11,B,Luego lo presentó como sarcasmo
+E22,veto_coalicion,P03,P06,B'Yachad,Otzma Yehudit,"C, A",-,exclusion,si,P03,'Itamar Ben Gvir no tiene lugar en mi gobierno',2026,Times of Israel,2026-02-20,C,
+E23,veto_coalicion,P03,P08,B'Yachad,Shas,B,-,condicionado,si,P03,'Ley Deri'; respuesta de Malkieli (Shas): una 'Ley Bennett',2026,Ynet; Substack,2026-10-06,B,
+E24,veto_coalicion,P03,P09,B'Yachad,UTJ,B,-,condicionado,si,P03,'La puerta está cerrada para quien apoye la evasión',2026,Ynet,2026,C,
+E25,veto_coalicion,P03,P11,B'Yachad,Ra'am,E,-,exclusion,si,P03,Bennett y Lapid consideran lastre asociarse con Ra'am tras el 7-O; en 2021 Ra'am sí estuvo en su coalición,2026,Israel Policy Forum,2026-01-26,C,Cambio de signo respecto a 2021
+E26,veto_coalicion,P05,P08,Yisrael Beiteinu,Shas,B,-,exclusion,si,P05,'Es imposible que nos sentemos con Shas y UTJ',2025-2026,JFeed (103FM); Jerusalem Post,2025-2026,B,
+E27,veto_coalicion,P05,P09,Yisrael Beiteinu,UTJ,B,-,exclusion,si,P05,'Es imposible que nos sentemos con Shas y UTJ',2025-2026,JFeed (103FM); Jerusalem Post,2025-2026,B,
+E28,veto_coalicion,P05,P11,Yisrael Beiteinu,Ra'am,E,-,exclusion,si,P05,'No hay lugar para elementos no sionistas en el próximo gobierno',2025,Jerusalem Post,2025,B,
+E29,veto_coalicion,P05,P10,Yisrael Beiteinu,Lista Conjunta,E,-,exclusion,si,P05,'No hay lugar para elementos no sionistas en el próximo gobierno',2025,Jerusalem Post,2025,B,
+E30,veto_coalicion,P05,P01,Yisrael Beiteinu,Likud,C,-,exclusion,si,P05,"'No me sentaré con Netanyahu'; abierto a un Likud sin Netanyahu si acepta límite de mandatos, comisión estatal y transporte en Shabat",2026,Times of Israel,2026,B,"Veto a la persona, no al partido"
+E31,veto_coalicion,P04,P01,Los Demócratas,Likud,C,-,exclusion,si,P04,'No nos sentaremos con Netanyahu y sus aliados. Punto.',2026,Jerusalem Post,2026-10-11,B,
+E32,veto_coalicion,P04,P08,Los Demócratas,Shas,B,-,exclusion,si,P04,"'Los haredíes quedarán fuera, eso está garantizado'",2026,Times of Israel,2026,C,
+E33,veto_coalicion,P04,P09,Los Demócratas,UTJ,B,-,exclusion,si,P04,"'Los haredíes quedarán fuera, eso está garantizado'",2026,Times of Israel,2026,C,
+E34,veto_coalicion,P01,P11,Likud,Ra'am,E,-,exclusion,si,P01,El Likud pidió proscribirlo; la Comisión Central lo vetó el 23-sep y la Corte Suprema revirtió la decisión,2026,Jerusalem Post; CIE,2026-09-23/10-02,A/B,
+E35,veto_coalicion,P01,P10,Likud,Lista Conjunta,E,-,exclusion,si,P01,El Likud pidió proscribirla; la Comisión Central la vetó el 23-sep y la Corte Suprema revirtió la decisión,2026,Jerusalem Post; CIE,2026-09-23/10-02,A/B,
+E36,veto_coalicion,P06,P11,Otzma Yehudit,Ra'am,E,-,exclusion,si,P06,"Ben Gvir pidió proscribirlo, llamándolos 'terroristas que apoyan a Hamás'",2026,Jerusalem Post,2026-09,B,
+E37,veto_coalicion,P08,P01,Shas,Likud,"C, B",±,condicionado,si,P08,"En el bloque, pero se negó a jurar lealtad; exige ley de reclutamiento antes de formar gobierno",2025-2026,Times of Israel; Jerusalem Post,2026,B,
+E38,veto_coalicion,P09,P01,UTJ,Likud,B,-,condicionado,si,P09,Salió de la coalición en jul 2025 por la ley de reclutamiento; las encuestas aún lo cuentan en el bloque de Netanyahu,2025,Jerusalem Post,2025-07/2026-10,B,Cambio de signo (antes +)
+E39,electoral,P12,P07,Amcha Yisrael,Religious Zionism,elect.,-,ninguno,si,P07,Smotrich acusó a Winter de 'apostar' con la derecha al correr solo,2026,Times of Israel,2026-09-08,B,
+E40,veto_coalicion,P13,TODOS,Reservistas-Económico,(todos),C,0,ninguno,no,,Puede entrar a coaliciones pro o anti-Netanyahu,2026,CIE,2026-09-28,C,

@@ -1,0 +1,18 @@
+leader_id,nombre,partido_id,rol,nucleo_10,fuente,confianza,nota
+L01,Benjamin Netanyahu,P01,Líder del Likud,1,Jerusalem Post; i24NEWS,B,
+L02,Gadi Eisenkot,P02,Líder de Yashar,1,Jerusalem Post; Times of Israel,B,
+L03,Naftali Bennett,P03,Líder de B'Yachad,1,JNS; Israel Policy Forum,A/B,
+L04,Yair Lapid,P03,N.º 2 de B'Yachad (Yesh Atid fusionado),1,JNS; Israel Policy Forum,A/B,
+L05,Yair Golan,P04,Líder de Los Demócratas,1,Jerusalem Post,B,
+L06,Avigdor Liberman,P05,Líder de Yisrael Beiteinu,1,Jerusalem Post,B,
+L07,Itamar Ben Gvir,P06,Líder de Otzma Yehudit,1,Jerusalem Post; Times of Israel,B,
+L08,Bezalel Smotrich,P07,Líder de Religious Zionism,1,Times of Israel; CIE,B,
+L09,Aryeh Deri,P08,Líder de Shas,1,Jerusalem Post,B,
+L10,Yitzhak Goldknopf,P09,Jefe de la facción Agudat Yisrael (UTJ),1,INN,B,"Ya no es el líder de la lista; Asher (Degel) la encabeza desde sep 2026. IPF, JPost y Wikipedia aún lo muestran como líder (desactualizados)"
+L11,Yousef Jabareen,P10,Líder de la Lista Conjunta (Hadash),0,Jerusalem Post; CIE,B,
+L12,Mansour Abbas,P11,Líder de Ra'am,0,Jerusalem Post; Times of Israel,B,
+L13,Ofer Winter,P12,Líder de Amcha Yisrael,0,Jerusalem Post,B,
+L14,Yoaz Hendel,P13,Co-líder de Reservistas-Económico,0,Jerusalem Post; The Petek,C,
+L15,Yaron Zelekha,P13,Co-líder de Reservistas-Económico,0,Jerusalem Post; The Petek,C,
+L16,Benny Gantz,P14,Líder de Azul y Blanco,0,Jerusalem Post; Times of Israel,B,
+L17,Yaakov Asher,P09,Líder de la lista de UTJ (Degel HaTorah) desde sep 2026,0,Times of Israel; N12/Mako; The Jewish Chronicle,B,Sustituyó a Gafni; confirmado con 3 fuentes. Posiciones 2 en adelante de la lista: sin dato

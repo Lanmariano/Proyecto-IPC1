@@ -1,0 +1,20 @@
+dimension,categoria,n
+apunta_a,politica,11
+apunta_a,partido,7
+apunta_a,persona,6
+apunta_a,mixto,3
+apunta_a,grupo_personas,1
+clase (todas las filas),veto,28
+clase (todas las filas),respaldo,2
+clase (todas las filas),demanda_cartera,1
+objetivo de vetos con apunta_a = persona,Ben Gvir,2
+objetivo de vetos con apunta_a = persona,Netanyahu,2
+objetivo de vetos con apunta_a = persona,Gadi Eisenkot,1
+objetivo de vetos con apunta_a = persona,Likud sin Netanyahu,1
+persona_objetivo_directo (objetivo_id = líder),Benjamin Netanyahu,4
+persona_objetivo_directo (objetivo_id = líder),Itamar Ben Gvir,2
+persona_objetivo_directo (objetivo_id = líder),Bezalel Smotrich,1
+persona_objetivo_directo (objetivo_id = líder),Gadi Eisenkot,1
+tipo_veto,exclusion,14
+tipo_veto,condicionado,13
+tipo_veto,apoyo,1
