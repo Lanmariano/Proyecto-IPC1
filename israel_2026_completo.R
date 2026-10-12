@@ -5,14 +5,14 @@
 # tablas derivadas. Sin modelos ni inferencia: solo conteos, sumas y posiciones.
 #
 # Cómo correrlo (Windows, macOS o Linux; R >= 4.2):
-#   1. Abrir Magar.Rproj en RStudio y luego abrir este archivo y presionar "Source".
+#   1. Abrir codigo-reporte.Rproj en RStudio y luego abrir este archivo y presionar "Source".
 #   2. O desde una terminal ubicada en la carpeta del proyecto:
 #        Rscript israel_2026_completo.R
 # Las rutas se resuelven con {here} a partir de la carpeta del proyecto (la que
-# contiene Magar.Rproj), así que no hay rutas absolutas ni setwd().
+# contiene codigo-reporte.Rproj), así que no hay rutas absolutas ni setwd().
 #
 # Estructura esperada:
-#   Magar.Rproj
+#   codigo-reporte.Rproj
 #   israel_2026_completo.R   <- este archivo
 #   Datos/                   <- CSV de entrada (no se modifican)
 #   output/                  <- figuras y tablas (se crea si no existe)

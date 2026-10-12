@@ -19,7 +19,7 @@ git clone git@github.com:Lanmariano/Proyecto-IPC1.git
 
 Requiere R 4.2 o posterior (Windows, macOS o Linux). El script instala los paquetes que falten: here, tidyverse, ggrepel, ggraph, igraph, scales, patchwork y ragg.
 
-**En RStudio:** abrir `Magar.Rproj`, luego abrir `israel_2026_completo.R` y presionar **Source**.
+**En RStudio:** abrir `codigo-reporte.Rproj`, luego abrir `israel_2026_completo.R` y presionar **Source**.
 
 **En una terminal**, ubicada en esta carpeta:
 
